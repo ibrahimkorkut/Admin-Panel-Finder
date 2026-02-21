@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+scan_results.txt
+scan_results_gui.txt
+.venv/
+env/
+venv/
+ENV/
+.idea/
+.vscode/
